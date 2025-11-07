@@ -1,0 +1,74 @@
+{
+  "downloadedAt": "2025-11-07T10:10:58.492Z",
+  "favicon": null,
+  "images": [
+    {
+      "originalUrl": "https://www.federerlaw.com/wp-content/themes/federerlaw/functions/thumb.php?src=wp-content/uploads/stl-skyline.png&w=643&h=360&zc=1&q=90",
+      "localPath": "/src/assets/images/thumb.php",
+      "alt": "",
+      "width": null,
+      "height": null
+    },
+    {
+      "originalUrl": "https://www.federerlaw.com/wp-content/themes/federerlaw/functions/thumb.php?src=wp-content/uploads/FF_Groups-119-SELECTED-1.jpg&w=643&h=360&zc=1&q=90",
+      "localPath": "/src/assets/images/thumb.php",
+      "alt": "",
+      "width": null,
+      "height": null
+    },
+    {
+      "originalUrl": "https://www.federerlaw.com/wp-content/themes/federerlaw/functions/thumb.php?src=wp-content/uploads/urban-rural-2.png&w=643&h=360&zc=1&q=90",
+      "localPath": "/src/assets/images/thumb.php",
+      "alt": "",
+      "width": null,
+      "height": null
+    },
+    {
+      "originalUrl": "https://www.federerlaw.com/wp-content/themes/federerlaw/functions/thumb.php?src=wp-content/uploads/gavel.png&w=643&h=360&zc=1&q=90",
+      "localPath": "/src/assets/images/thumb.php",
+      "alt": "",
+      "width": null,
+      "height": null
+    },
+    {
+      "originalUrl": "https://www.federerlaw.com/wp-content/themes/federerlaw/images/btn-prev-slider.png",
+      "localPath": "/src/assets/images/btn-prev-slider.png",
+      "alt": "<",
+      "width": null,
+      "height": null
+    },
+    {
+      "originalUrl": "https://www.federerlaw.com/wp-content/themes/federerlaw/images/btn-next-slider.png",
+      "localPath": "/src/assets/images/btn-next-slider.png",
+      "alt": ">",
+      "width": null,
+      "height": null
+    },
+    {
+      "originalUrl": "https://www.federerlaw.com/wp-content/uploads/real-estate.jpg",
+      "localPath": "/src/assets/images/real-estate.jpg",
+      "alt": "group",
+      "width": null,
+      "height": null
+    }
+  ],
+  "metaTags": {
+    "title": "REAL ESTATE ATTORNEYS St. Charles & St. Louis Missouri Property Lawyers",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "robots": "index, follow",
+    "og:type": "website.business.law",
+    "og:locale": "en_US",
+    "twitter:card": "summary_large_image",
+    "address": "150 Chesterfield, MO 63005"
+  },
+  "originalSeoData": {
+    "title": "REAL ESTATE ATTORNEYS St. Charles & St. Louis Missouri Property Lawyers",
+    "description": "",
+    "url": "https://www.federerlaw.com/",
+    "siteName": "REAL ESTATE ATTORNEYS St. Charles & St. Louis Missouri Property Lawyers",
+    "keywords": "",
+    "author": "",
+    "canonicalUrl": "https://www.federerlaw.com/",
+    "timestamp": "2025-11-07T10:10:13.907Z"
+  }
+}
